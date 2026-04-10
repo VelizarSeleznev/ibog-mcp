@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+coverage/
+target/
+

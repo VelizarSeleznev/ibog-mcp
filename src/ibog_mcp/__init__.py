@@ -1,0 +1,2 @@
+"""iBog MCP server package."""
+

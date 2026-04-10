@@ -1,0 +1,26 @@
+[project]
+name = "ibog-mcp"
+version = "0.1.0"
+description = "MCP server for browsing and retrieving iBog/Systime book content"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "beautifulsoup4>=4.13.4",
+  "httpx>=0.28.1",
+  "mcp>=1.6.0",
+]
+
+[project.scripts]
+ibog-mcp = "ibog_mcp.server:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
